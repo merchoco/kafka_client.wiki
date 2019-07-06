@@ -10,18 +10,13 @@
 参考：
  https://mvnrepository.com/artifact/org.apache.kafka/kafka-clients 
 
-**博客地址**：
-[写在前面](https://blog.csdn.net/m15517986455/article/details/94862376)
-
-[1 官方入门demo](https://blog.csdn.net/m15517986455/article/details/94863942)
-
-[2 KafkaProducer初探](https://blog.csdn.net/m15517986455/article/details/94867725)
-
-[3 KafkaProducer实例化-初始化配置](https://blog.csdn.net/m15517986455/article/details/94890296)
-
-[4 KafkaProducer实例化-核心构造方法](https://blog.csdn.net/m15517986455/article/details/94908960)
-
-[5 初始化分区器和DefaultPartitioner分区实现分析](https://blog.csdn.net/m15517986455/article/details/94912118)
+## 博客地址
+### [写在前面](https://blog.csdn.net/m15517986455/article/details/94862376)
+### [1 官方入门demo](https://blog.csdn.net/m15517986455/article/details/94863942)
+### [2 KafkaProducer初探](https://blog.csdn.net/m15517986455/article/details/94867725)
+### [3 KafkaProducer实例化-初始化配置](https://blog.csdn.net/m15517986455/article/details/94890296)
+### [4 KafkaProducer实例化-核心构造方法](https://blog.csdn.net/m15517986455/article/details/94908960)
+### [5 初始化分区器和DefaultPartitioner分区实现分析](https://blog.csdn.net/m15517986455/article/details/94912118)
 
 
 
