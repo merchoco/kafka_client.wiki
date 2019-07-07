@@ -17,6 +17,7 @@
 #### [3 KafkaProducer实例化-初始化配置](https://blog.csdn.net/m15517986455/article/details/94890296)
 #### [4 KafkaProducer实例化-核心构造方法](https://blog.csdn.net/m15517986455/article/details/94908960)
 #### [5 初始化分区器和DefaultPartitioner分区实现分析](https://blog.csdn.net/m15517986455/article/details/94912118)
+#### [6 Serializer分析和源码解读.md](https://blog.csdn.net/m15517986455/article/details/95011811)
 
 
 
