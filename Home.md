@@ -16,10 +16,12 @@
 #### [2 KafkaProducer初探](https://blog.csdn.net/m15517986455/article/details/94867725)
 #### [3 KafkaProducer实例化-初始化配置](https://blog.csdn.net/m15517986455/article/details/94890296)
 #### [4 KafkaProducer实例化-核心构造方法](https://blog.csdn.net/m15517986455/article/details/94908960)
-#### [5 初始化分区器和DefaultPartitioner分区实现分析](https://blog.csdn.net/m15517986455/article/details/94912118)
-#### [6 Serializer分析和源码解读.md](https://blog.csdn.net/m15517986455/article/details/95011811)
-#### [7 序列化集成 Kryo](https://blog.csdn.net/m15517986455/article/details/95182679)
-#### [8 序列化集成ptotobuf](https://blog.csdn.net/m15517986455/article/details/95183700)
+#### [5 KafkaProducer发送消息简要流程](https://blog.csdn.net/m15517986455/article/details/95333565)
+#### [6 producer拦截器源码分析](https://blog.csdn.net/m15517986455/article/details/95333748)
+#### [7 Serializer分析和源码解读.md](https://blog.csdn.net/m15517986455/article/details/95011811)
+#### [7-1 序列化集成 Kryo](https://blog.csdn.net/m15517986455/article/details/95182679)
+#### [7-2 序列化集成ptotobuf](https://blog.csdn.net/m15517986455/article/details/95183700)
+#### [8 初始化分区器和DefaultPartitioner分区实现分析](https://blog.csdn.net/m15517986455/article/details/94912118)
 
 ### 结构介绍：
  learn1：快速入门
