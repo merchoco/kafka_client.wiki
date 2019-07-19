@@ -22,6 +22,7 @@
 #### [7-1 序列化集成 Kryo](https://blog.csdn.net/m15517986455/article/details/95182679)
 #### [7-2 序列化集成ptotobuf](https://blog.csdn.net/m15517986455/article/details/95183700)
 #### [8 初始化分区器和DefaultPartitioner分区实现分析](https://blog.csdn.net/m15517986455/article/details/94912118)
+#### [9 producer发送消息-追加到缓存分析](https://blog.csdn.net/m15517986455/article/details/95936673)
 
 ### 结构介绍：
  learn1：快速入门
